@@ -1,8 +1,8 @@
-# Bienvenido a la Wiki de diPakExtractor
+# Bienvenido a la Wiki de divPakExtractor
 
-* [Compilar](Compilar la herramienta)
-* [Usar](Usar la herramienta)
-* [Formato](Formato de archivo)
+* [[Compilar]]
+* [[Usar la herramienta]]
+* [[Formato de archivo]]
 
 
 
