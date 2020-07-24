@@ -1,6 +1,8 @@
 # Bienvenido a la Wiki de diPakExtractor
 
-* `Compilar`
+* [Compilar](Compilar la herramienta)
+* [Usar](Usar la herramienta)
+* [Formato](Formato de archivo)
 
 
 
